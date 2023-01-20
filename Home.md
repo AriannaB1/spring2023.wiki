@@ -30,3 +30,11 @@ Section: Binary Numbers and base systems as fast as possible
 There are ten symbols we use for all of our numbers. With the use of two symbols, there needs to be digits that are two times greater than the digit to the right. The reason we use the base ten system is likely because we have ten fingers, which are also known as digits. In other systems that have digits higher than ten, it is standard to use letters to represent numerals that are higher than nine. 
 
 This video was pretty easy to understand and I felt like it was good for quick information. The information in this video was good and important because it tells you the basics about the binary code and a little bit of history behind it. I would recommend this video to someone to learn the basics about binary numbers and about the other symbols that can be used like letters.
+
+Tech Journal 1
+Creating A Windows Virtual Machine
+Arianna Belliveau
+
+In this lab I had to create a new windows 10 virtual machine.I didn't run into any problems while doing this assignment. I saw all of the information about my computer, and both of the VMs I set up.
+
+
