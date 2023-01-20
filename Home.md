@@ -35,6 +35,6 @@ Tech Journal 1
 Creating A Windows Virtual Machine
 Arianna Belliveau
 
-In this lab I had to create a new windows 10 virtual machine.I didn't run into any problems while doing this assignment. I saw all of the information about my computer, and both of the VMs I set up.
+In this lab I had to create a new windows 10 virtual machine. I didn't run into any problems while doing this assignment. I saw all of the information about my computer, and both of the VMs I set up. There was no mistakes when I set up the Linux VM. 
 
 
