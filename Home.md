@@ -1,3 +1,32 @@
 Welcome to the spring2023 wiki!
 
 ![tableofcontents](https://user-images.githubusercontent.com/122931092/213001382-220b6ea1-9b02-48a2-9eb3-8e59f1628a11.PNG)
+
+Reading Journal #1
+Section: Numbers Systems-Decimal, Binary, Octal and Hexadecimal
+
+In this reading the author is telling/showing us how to build a number system. Then the author tells us how to make a number system with binary. The binary number system is based on two digits and each position is worth two times more than the previous position (Athapathu, 2017, para. 13). Reading binary is like reading decimals, the right digit says what it means, then the next one means two times the one before it, and it continues. Binary 101 is equal to 5 in decimal. These rules also apply to octal and hexadecimal number systems. I am confused on how the octal system works, I can't figure out how it continues even with the visual aid in the reading. 
+
+This article made me a bit confused because of the language used. The author wrote in broken English so it made it a bit difficult to follow along with what they were saying and understanding some of the ideas written. I believe I still learned something from the article though and I did manage to figure out what it was about. Building and being able to read number systems are important because computers are made up of these codes and it is important to learn these systems if you want a job that has to do with working with computers on a deeper level. This did help refresh my memory from last semester on how to read binary. I feel like I would probably not recommend this specific text to others because of how confusing it is for me.
+
+Section: Hexadecimal Notation
+
+Hexadecimal uses digits 0-9 and characters starting from ‘A’ to ‘F’ which altogether contains 16 different values. A single hexadecimal digit can be represented by 4 binary digits (Athapathu, 2018, para. 1). If you are converting binary into hexadecimal, you have to split up the binary into four digit chunks. If there are leftover numbers that are less than a group of four add zeros to the left of the numbers to make it into a group of four. Then convert the groups into binary. 
+
+This article was easier to read than the first one and I understood it right away. This article helped me refresh my memory on hexadecimal and how it is written out and how to convert it to binary. I would recommend this article to others as a quick way to learn the basics of what hexadecimal is or to help relearn what it is.
+
+Section: Signed and Unsigned numbers
+
+Computers use binary digits to store and process information (Athapathu, 2018, para. 1). Computer word is a unit of data with a defined bit length that a CPU can process at one go (Athapathu, 2018, para. 3). 
+
+This image shows binary code and points to the most significant bit and the least significant bit. Because there are 32 bits, we can represent numbers from 0 to 2^32-1.  
+Computer programs use negative and positive numbers. Computers use two's complement encoding to represent negative values. The most significant bit would be negative with this encoding. All negative numbers will have 1 in the most significant bit, also known as the sign bit. When the sign bit is 1 it is negative and when it is 0 it is positive. 
+This screenshot is an example of how to take a binary number, do the math, and find the value of the encoded number. Zero extension is when you convert an unsigned number with w-bits to a number with more than w-bits. You add zeros to the left of the binary code. If you had a binary code that was 16 bits and you wanted it to be 32 bits, you fill the bits with zeros till you have 32. The sign extension is very confusing to me, I don't understand what you are supposed to do.
+
+This reading wasn't too difficult for me. The sign extension part has me confused but the rest of it I understood. I would recommend this text to others because I feel like the author does a good job explaining everything except for the sign extension part. I feel like the steps are not detailed enough to really grasp the concept of what you are supposed to do.
+
+Section: Binary Numbers and base systems as fast as possible
+
+There are ten symbols we use for all of our numbers. With the use of two symbols, there needs to be digits that are two times greater than the digit to the right. The reason we use the base ten system is likely because we have ten fingers, which are also known as digits. In other systems that have digits higher than ten, it is standard to use letters to represent numerals that are higher than nine. 
+
+This video was pretty easy to understand and I felt like it was good for quick information. The information in this video was good and important because it tells you the basics about the binary code and a little bit of history behind it. I would recommend this video to someone to learn the basics about binary numbers and about the other symbols that can be used like letters.
