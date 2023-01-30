@@ -37,4 +37,10 @@ Arianna Belliveau
 
 In this lab I had to create a new windows 10 virtual machine. I didn't run into any problems while doing this assignment. I saw all of the information about my computer, and both of the VMs I set up. There was no mistakes when I set up the Linux VM. 
 
+Tech Journal 2
+Data Types and Representations
+Arianna Belliveau
+
+In this lab I learned how to open a file in a hex editor and look at the hexadecimal symbols that make up the files. I also saw how you can see the information about what programs are used to create images or files. I ran into no problems while doing this lab.
+
 
