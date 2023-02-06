@@ -65,6 +65,11 @@ Tech Journal 3
 
 In this lab we were using a CPU simulator to see the steps processors take to move data. I learned how to use the move command to put values into a register and move values from one register to another. I also used comparison instructions to compare values in registers and add commands to add values in different registers to each other. I did not run into any problems with this lab.
 
+Tech Journal 4
+
+In this lab I saw the CPU of my computer and I tested the performance of my CPU using the website cpux.net. I did have some trouble figuring out how to properly work the website for a while but I eventually realized I was supposed to click the run CPU stress test button. I also learned what threads are in this lab. 
+
+
 
 
 
