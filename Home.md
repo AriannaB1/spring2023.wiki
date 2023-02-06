@@ -69,6 +69,16 @@ Tech Journal 4
 
 In this lab I saw the CPU of my computer and I tested the performance of my CPU using the website cpux.net. I did have some trouble figuring out how to properly work the website for a while but I eventually realized I was supposed to click the run CPU stress test button. I also learned what threads are in this lab. 
 
+abelliveau_ReadingJournal3
+
+There are two main types of memory, there is random-access or RAM and read-only memory or ROM. There are two major types of RAM—dynamic RAM and static RAM. Dynamic RAM is slower than static RAM, but it is less expensive. Most memory on a motherboard is DRAM, but SRAM can be found in the processor, in the processor housing, and sometimes on the motherboard. SRAM can also be called cache memory. Heat spreaders are used to dissipate heat away from the memory, they are usually made of aluminum or copper. 
+
+Virtual memory is using hard drive space as RAM. It allows the operating system to run larger applications and it manages multiple applications that are loaded at the same time. A swap file is a chunk of hard drive space that applications use like RAM. There are other names for it such as page file and paging file. 
+
+You can monitor your device's memory storage in the task manager under the performance tab. You can see what memory is in use, what is free, what is modified and what is on standby. If your operating system is having problems with the memory, it can cause errors. If this happens you should check to see how much memory your computer has left.
+
+Flash memory is a solid state memory that holds data even if the computer is shut off. As a replacement for the BIOS chip, PCs use flash memory. Flash memory is used on smartphones, network devices, tablets, and digital cameras. 
+
 
 
 
