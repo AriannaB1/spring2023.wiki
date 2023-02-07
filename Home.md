@@ -79,6 +79,10 @@ You can monitor your device's memory storage in the task manager under the perfo
 
 Flash memory is a solid state memory that holds data even if the computer is shut off. As a replacement for the BIOS chip, PCs use flash memory. Flash memory is used on smartphones, network devices, tablets, and digital cameras. 
 
+Tech Journal 5
+
+In this lab I used the process explorer to examine programs and their processes. I learned more about threads and I also learned about stacks. I didnt run into any problems with this lab. 
+
 
 
 
