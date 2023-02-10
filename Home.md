@@ -83,6 +83,10 @@ Tech Journal 5
 
 In this lab I used the process explorer to examine programs and their processes. I learned more about threads and I also learned about stacks. I didnt run into any problems with this lab. 
 
+Tech Journal 6
+
+In this lab I downloaded files and ran commands to see the contents of memory in them. Some commands to remember are vol.exe -f filename.extension pslist, vol.exe -f filename.extension imageinfo, vol.exe -f filename.extension procdump -D name/ -p PID#, vol.exe -f filename.extension hashdump, vol.exe -f filename.extension cmdline. The only problem I ran into with this lab is when I downloaded a file of my choice, I didn't know I was supposed to put it in the folder that was given to us at the start of the lab.
+
 
 
 
