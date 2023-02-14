@@ -87,6 +87,28 @@ Tech Journal 6
 
 In this lab I downloaded files and ran commands to see the contents of memory in them. Some commands to remember are vol.exe -f filename.extension pslist, vol.exe -f filename.extension imageinfo, vol.exe -f filename.extension procdump -D name/ -p PID#, vol.exe -f filename.extension hashdump, vol.exe -f filename.extension cmdline. The only problem I ran into with this lab is when I downloaded a file of my choice, I didn't know I was supposed to put it in the folder that was given to us at the start of the lab.
 
+abelliveau_TechJournal7
+
+What is the largest capacity single hard drive you can find for sale on the internet(newegg.com or amazon.com are good options)? What is the capacity? How much does it cost?
+
+20 TB, $379.99
+
+What is the largest capacity single SSD you can find for sale on the internet(newegg.com or amazon.com are good options)? What is the capacity? How much does it cost?
+
+30.72 TB, $4,675.00
+
+Find and compare 2 hard drives of the same capacity from the website newegg.com that have a significant price difference.  What may be the reason for this, include one specification to back up your thoughts.
+
+The Seagate IronWolf Pro hard drive costs $2790.99 and the Refurbished
+WP Arsenal costs $179.99. They are both hard drives that have 16 TB of capacity on them. The reason the IronWolf one is more expensive is because it comes with lots of warranties for things like data recovery. 
+
+Compare an SSD to a Hard Drive. Do a feature-to-feature comparison for at least 2 features other than size. 
+
+Hard drives have disks inside that are written on to store data. SSDs store data on memory chips. SSDs are faster than hard drives and quieter. Hard drives are cheaper than SSDs and they have more storage capacity. 
+
+Briefly describe the difference between SAN and NAS. Storage Area Network vs. Network-attached storage.
+
+NAS is a single storage device while SAN is a network of multiple devices. NAS provides data storage that is file-based to devices on a network. SAN is a storage system that is in blocks. This system allows everyone on one network to access files at the same time and even access the same files at once.
 
 
 
