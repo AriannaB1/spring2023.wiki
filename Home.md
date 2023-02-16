@@ -87,13 +87,28 @@ Tech Journal 6
 
 In this lab I downloaded files and ran commands to see the contents of memory in them. Some commands to remember are vol.exe -f filename.extension pslist, vol.exe -f filename.extension imageinfo, vol.exe -f filename.extension procdump -D name/ -p PID#, vol.exe -f filename.extension hashdump, vol.exe -f filename.extension cmdline. The only problem I ran into with this lab is when I downloaded a file of my choice, I didn't know I was supposed to put it in the folder that was given to us at the start of the lab.
 
+Reading Journal 4
+
+Storage is stored on optical media, flash media, and magnetic media like hard drives. Data can also be stored "in the cloud", which means you can store and access data through the internet. 
+
+Hard drives are one of the most popular devices for storing data. The drives can either be mounted inside of a computer case or attached to a USB, eSATA, IEEE 1394, or eSATAp port. Hard drives come in different sizes, for small server models and desktop computers 5.25 inch and 3.5 inch drives are used. For laptops and ultrabooks there is the 2.5 inch form factor. There is also a 1.8 inch form factor which can be used and can be found in SSDs, Ultrabooks, and ultraportable devices like MP3 players. 
+
+SSDs are another type of storage device that used DRAM technologies instead of hard drive technologies. SSDs do not have any moving parts because they store memory on chips while hard drives store memory on spinning disks. SSDs use flash memory so they are reliable, low heat producing, quiet, fast, and long lasting. They are installed on laptops and desktops as internal and external units. SSDs are more expensive than hard drives.
+
+Hard drive systems need a set of rules to operate. These rules are what specifies the number of heads on the drive, what commands the drive responds to, the cables used with the drive, the number of devices supported, the number of data bits transferred at one time, and more. These rules are called an interface, which is what governs communication with the hard drive. The tow major interfaces of a hard drive are integrated drive electronics (IDE) and small computer system interface (SCSI). The most common in home and office computers is IDE. SCSI is found more commonly in network servers. 
+
+"A cluster is the smallest amount of space reserved for one file and is made up of a specific number of sectors" (Schmidt 2016). A sector is a specific section of a disk that has a specific amount of data stored on it. A cylinder is all of the disks in one hard drive.
+
+Fault tolerance is what allows a hard drive to keep working even if there is a hardware or software failure. 
+
+
 abelliveau_TechJournal7
 
 What is the largest capacity single hard drive you can find for sale on the internet(newegg.com or amazon.com are good options)? What is the capacity? How much does it cost?
 
 20 TB, $379.99
 
-What is the largest capacity single SSD you can find for sale on the internet(newegg.com or amazon.com are good options)? What is the capacity? How much does it cost?
+What is the largest capacity single SSD you can find for sale on the internet(newegg.com or amazon.com are good options)?   
 
 30.72 TB, $4,675.00
 
