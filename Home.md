@@ -125,6 +125,18 @@ Briefly describe the difference between SAN and NAS. Storage Area Network vs. Ne
 
 NAS is a single storage device while SAN is a network of multiple devices. NAS provides data storage that is file-based to devices on a network. SAN is a storage system that is in blocks. This system allows everyone on one network to access files at the same time and even access the same files at once.
 
+Tech Journal 8
+
+Define:
+
+file system: it is what disks use to keep data stored 
+
+physical disk: they are 
+
+volume: 
+
+partition: 
+
 
 
 
