@@ -131,11 +131,11 @@ Define:
 
 file system: it is what disks use to keep data stored 
 
-physical disk: they are 
+physical disk: they are the storage device where data is stored
 
-volume: 
+volume: it is a part of a disk that you interact with to access data 
 
-partition: 
+partition: it is a section of the disk with a specific set of data written on it
 
 
 
