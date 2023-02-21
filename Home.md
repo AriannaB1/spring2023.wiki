@@ -137,6 +137,9 @@ volume: it is a part of a disk that you interact with to access data
 
 partition: it is a section of the disk with a specific set of data written on it
 
+Reading Journal 5
+
+Computer-aided design (CAD) and computer-aided manufacturing (CAM) systems are used by engineers in manufacturing plants to create things, and graphic design personnel use a similar type of system. Studio/video editing workstations are used to manipulate sounds or video. These systems require a lot of RAM and hard drive space. There are two things a virtualization workstation can be, a workstation with at least one operating system in its own virtual machine, separate from the host system. Or its a workstation that uses hardware and software virtualization techniques to give an end user a controlled workstation environment. "A thin client workstation is a desktop or laptop that has a display, mouse, keyboard, and network connectivity and runs applications from a server" (Schmidt 2016). These are less expensive than a normal workstation. Storage on these is usually cloud-based or on remote storge media. The most common type of desktop or laptop in the work environment is a thick client computer. "A home server computer is used to store data, function as a web server, print server, or file server, control media streaming, be accessible from outside the home, control devices, and manage backups of other computers" (Schmidt 2016). "The motherboard, chipset, and CPU are all directly related to one another and should be designed in conjunction with one another" (Schmidt 2016). "When selecting a power supply, it is all about the size (form factor), total wattage for specific voltage levels, number of connectors, and power efficiency" (Schmidt 2016). "The storage subsystem consists of magnetic or flash technologies for internal or external hard drives, flash storage (including SSDs), or optical drives." (Schmidt 2016). 
 
 
 
