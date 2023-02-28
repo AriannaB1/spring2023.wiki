@@ -145,5 +145,8 @@ Tech Journal 9
 
 In this lab I used the website pcpartpicker.com to create different pc's that would support different applications and saw what the price of these pc's would be. I did not run in to any issues during this lab.
 
+Tech Journal 10
+In this lab I used a bunch of different commands to run different tools that windows has. The tools I ran were psinfo, pslist, pslist > %userprofile%\desktop\processes.txt, du /?, du “c:\Program Files\*”, du -v “c:\Program Files\*”, hex2dec, diskext, and contig. 
+
 
 
