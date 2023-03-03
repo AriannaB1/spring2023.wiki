@@ -148,5 +148,11 @@ In this lab I used the website pcpartpicker.com to create different pc's that wo
 Tech Journal 10
 In this lab I used a bunch of different commands to run different tools that windows has. The tools I ran were psinfo, pslist, pslist > %userprofile%\desktop\processes.txt, du /?, du “c:\Program Files\*”, du -v “c:\Program Files\*”, hex2dec, diskext, and contig. 
 
+Tech Journal 11
+Explain how someone might use the Task Scheduler maliciously. 
+You could schedule a malware to start at a certain time without anyone knowing about it.
+
+How might the Event Viewer be useful when investigating a security incident?
+It can show if there are any warnings or critical problems going on with the security on your device(s).
 
 
