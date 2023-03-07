@@ -155,4 +155,5 @@ You could schedule a malware to start at a certain time without anyone knowing a
 How might the Event Viewer be useful when investigating a security incident?
 It can show if there are any warnings or critical problems going on with the security on your device(s).
 
-
+Tech Journal 12
+In this lab I used the performance monitor to see how windows can monitor disk and process I/0. I added counters to the performance monitor to look at the percent processor time and the average disk/bytes read. I also got a performance report for my entire system that showed me everything that is happening within my computer and all of the equipment in it.
