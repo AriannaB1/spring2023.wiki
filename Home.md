@@ -157,3 +157,12 @@ It can show if there are any warnings or critical problems going on with the sec
 
 Tech Journal 12
 In this lab I used the performance monitor to see how windows can monitor disk and process I/0. I added counters to the performance monitor to look at the percent processor time and the average disk/bytes read. I also got a performance report for my entire system that showed me everything that is happening within my computer and all of the equipment in it.
+
+Reading Journal 6
+
+Between the OSI and TCP/IP Model, which one seems more useful for describing networks? 
+Because there are less layers in the TCP/IP Model, it makes it easier to follow and remember the steps.
+Suppose a colleague came to you and said that they could not connect to a website. How might you use some or all of the network tools from this chapter to diagnose the problem?
+You can check to see if the website is down, you can restart your router, you can try to access the website from a different device to see if ti is just your device that isnt working or other devices.
+How would you classify Champlain's network (for example, is it a PAN, LAN, or WAN)?
+I believe Champlain's network is a MAN type. I think it is this type because our campus has multiple buildings that are all connected to each other.
