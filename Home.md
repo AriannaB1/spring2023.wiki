@@ -166,3 +166,8 @@ Suppose a colleague came to you and said that they could not connect to a websit
 You can check to see if the website is down, you can restart your router, you can try to access the website from a different device to see if ti is just your device that isnt working or other devices.
 How would you classify Champlain's network (for example, is it a PAN, LAN, or WAN)?
 I believe Champlain's network is a MAN type. I think it is this type because our campus has multiple buildings that are all connected to each other.
+
+Tech Journal 13
+In this lab I used commands in the command prompt to see things about my computer and the network its on. The commands I used were ping, tracert, ipconfig /all, getmac, hostname, netstat, netstat -s -p tcp -f, netstat -e -t 5. The ping command allows me to see IP addresses. Tracert allows me to trace the route of network traffic between devices. getmac showed me my computers mac address. hostname shows me the name of my computer. ipconfig /all shows me all of the network configurations my computer has. netstat shows me different statistics of my computers network.
+
+
