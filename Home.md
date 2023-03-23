@@ -169,6 +169,11 @@ I believe Champlain's network is a MAN type. I think it is this type because our
 
 Tech Journal 13
 
+In this lab I used Linux to install tools that allowed me to check various information related to I/0. The commands used to install each tool were sudo apt install htop iotop, sudo apt install sysstat -y, sudo apt install ioping, and sudo apt install sysbench. The iotop command allows you to see if a system is struggling with disk throughput. It is a common way for a system administrator to troubleshoot performance on a server because you can see which users are impacting I/0 performance and by how much. The command iostat shows you a CPU report and a device utilization report. The output of this command can help administrators determine how much time the system has spent idle or waiting. The command ioping -c 12 . tests the hard drive I/0 performance from the current directory. "." tells it to use the current directory, the 12 tells it 12 times using the "-c" count switch. This can be helpful when troubleshooting system performance because it shows you how the hard drive is currently doing which allows you to see if it is properly working. The command sysbench --test=memory --memory-block-size=1M --memory-total-size=10G run tests the memory and latency of the RAM on a computer. 
+
+
+Tech Journal 14
+
 In this lab I used commands in the command prompt to see things about my computer and the network its on. The commands I used were ping, tracert, ipconfig /all, getmac, hostname, netstat, netstat -s -p tcp -f, netstat -e -t 5. The ping command allows me to see IP addresses. Tracert allows me to trace the route of network traffic between devices. getmac showed me my computers mac address. hostname shows me the name of my computer. ipconfig /all shows me all of the network configurations my computer has. netstat shows me different statistics of my computers network.
 
 
