@@ -178,8 +178,12 @@ In this lab I used commands in the command prompt to see things about my compute
 
 Tech Journal 15
 
-In this lab I learned how to use commands and scripts in Microsoft PowerShell. The command "Get-Command" shows you all of the commands available on your system. "Get-Filehash" followed by the path to a file gets you the SHA256 hash of that file. "test-path" shows you if all of the elements of a file path work. You can make scripts in the notepad, in this lab I made a script that said "get-date", and saved it as getdate.ps1. The ps1 is the extension for PowerShell scripts. You run the script the same way you run the other commands. i also learned how to create a script for scraping a webpage for data. 
+In this lab I learned how to use commands and scripts in Microsoft PowerShell. The command "Get-Command" shows you all of the commands available on your system. "Get-Filehash" followed by the path to a file gets you the SHA256 hash of that file. "test-path" shows you if all of the elements of a file path work. You can make scripts in the notepad, in this lab I made a script that said "get-date", and saved it as getdate.ps1. The ps1 is the extension for PowerShell scripts. You run the script the same way you run the other commands. i also learned how to create a script for scraping a webpage for data.
+ 
 ![7](https://user-images.githubusercontent.com/122931092/228345035-d7f31f3d-9de5-4d98-ad12-eddddc3f24f1.PNG)
+
 This picture shows the lines that I put into a note file to create a script that would scrape google.com. the file name was "scrape.ps1". 
+
 ![8](https://user-images.githubusercontent.com/122931092/228345509-108f9364-e891-4e89-8fa2-697632d3f10e.PNG)
+
 In this picture is the script to be able to scrape any website that will let you scrape it.
