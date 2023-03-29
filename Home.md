@@ -187,3 +187,7 @@ This picture shows the lines that I put into a note file to create a script that
 ![8](https://user-images.githubusercontent.com/122931092/228345509-108f9364-e891-4e89-8fa2-697632d3f10e.PNG)
 
 In this picture is the script to be able to scrape any website that will let you scrape it.
+
+Reading Journal 7
+
+Operating system (OS)- “software that coordinates the interaction between hardware and any software applications, as well as the interaction between a user and the computer.” (Schmidt 2016). Command prompts are where you can use commands specific to an OS to do different things. Sometimes you need to be an administrator to run certain commands. You can run it as administrator by right clicking the command prompt icon and selecting run as administrator. When a computer boots, each hardware device is assigned a drive letter. These letters are important because they are used by a command prompt to see what drive you want to run the commands through. Commands are not capitalization sensitive, but they must be typed in a specific way for them to work. The starting point for all directories is called the root directory, from here you can create and access all other directories. Files are kept in directories and there can be an infinite amount of files in a directory.
