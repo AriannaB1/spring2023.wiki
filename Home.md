@@ -191,3 +191,15 @@ In this picture is the script to be able to scrape any website that will let you
 Reading Journal 7
 
 Operating system (OS)- “software that coordinates the interaction between hardware and any software applications, as well as the interaction between a user and the computer.” (Schmidt 2016). Command prompts are where you can use commands specific to an OS to do different things. Sometimes you need to be an administrator to run certain commands. You can run it as administrator by right clicking the command prompt icon and selecting run as administrator. When a computer boots, each hardware device is assigned a drive letter. These letters are important because they are used by a command prompt to see what drive you want to run the commands through. Commands are not capitalization sensitive, but they must be typed in a specific way for them to work. The starting point for all directories is called the root directory, from here you can create and access all other directories. Files are kept in directories and there can be an infinite amount of files in a directory.
+
+Tech Journal 16
+
+In this lab I used kali to learn about scripting. I ran different scripts that executed different things. I ran a script that said hello to me when I typed in my name and a script that showed me the forecast for the next few days. 
+
+#!/bin/bash
+
+echo -e "Please enter your name: "
+read name
+echo "Nice to meet you $name"
+
+This script is the script that said hello to me. It is a bash script, all bash scripts are saved with .sh file extensions. You also need to go the the permissions of the file to allow it to run. to do this you right click the file, go to properties, go to permissions, and then check the box at the bottom. I also ran a python script which showed me my name in pig Latin. Scripts that are python are saved with .py file extensions. Since python is not the default I had to type python3 before the path to the script.
